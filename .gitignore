@@ -1,0 +1,16 @@
+node_modules/
+.env
+.auth/
+*.log
+db-data/
+# run output
+test-results/
+playwright-report/
+blob-report/
+.playwright-mcp/
+evidence/playwright/html-report/
+evidence/playwright/defects-report/
+evidence/playwright/visual-defect-report/
+evidence/playwright/*.json
+# agent logs are kept as evidence
+!evidence/playwright/agents/*.log

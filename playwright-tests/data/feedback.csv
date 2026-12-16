@@ -1,0 +1,7 @@
+id,email,rating,message,field,error
+DDT-FDB-01,ali@example.com,5,Great gear and quick delivery.,,
+DDT-FDB-02,ali.example.com,4,Nice selection of tents.,email,Enter a valid email address.
+DDT-FDB-03,ali@example.com,3,,message,Feedback must be at least 10 characters.
+DDT-FDB-04,ali@example.com,3,Too short,message,Feedback must be at least 10 characters.
+DDT-FDB-05,ali@example.com,,The boots fit very well.,rating,Choose a rating.
+DDT-FDB-06,sara@example.com,1,Ten chars!,,

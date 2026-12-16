@@ -1,0 +1,42 @@
+<!-- views/register.ejs: sign-up form.
+     "errors" and "form" come from authController. If the server finds a mistake it shows
+     the form again with the typed values (form redisplay) and the error messages.
+     The "<%%= value %>" tag escapes the output, so typed HTML/JavaScript is shown as plain text (XSS protection). -->
+<section class="auth-section">
+  <div class="auth-card">
+    <p class="mono">JOIN TRAILMARK</p>
+    <h1 class="page-title">Create your account</h1>
+
+    <form id="registerForm" action="/register" method="POST" novalidate>
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" value="<%= form.name || '' %>" placeholder="Your name">
+        <small class="field-error" data-error-for="name"><%= errors.name || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" value="<%= form.email || '' %>" placeholder="you@example.com">
+        <small class="field-error" data-error-for="email"><%= errors.email || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="phone">Mobile number</label>
+        <input type="tel" id="phone" name="phone" value="<%= form.phone || '' %>" placeholder="0300-1234567">
+        <small class="field-error" data-error-for="phone"><%= errors.phone || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="8+ characters, Aa and 1">
+        <small class="field-error" data-error-for="password"><%= errors.password || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="confirm">Repeat password</label>
+        <input type="password" id="confirm" name="confirm" placeholder="Repeat your password">
+        <small class="field-error" data-error-for="confirm"><%= errors.confirm || '' %></small>
+      </div>
+      <button type="submit" class="primary-button w-100">Create account</button>
+      <p class="auth-switch">Already have an account? <a href="/login">Log in</a></p>
+    </form>
+  </div>
+</section>
+
+<script src="/js/validate.js"></script>

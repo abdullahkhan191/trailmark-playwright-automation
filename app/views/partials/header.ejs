@@ -1,0 +1,29 @@
+<!-- views/partials/header.ejs: the navigation bar, included on every page. -->
+<header class="site-header">
+  <nav class="navbar container-wide" aria-label="Main navigation">
+    <a class="brand" href="/">TRAILMARK<span>.</span></a>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="/" class="<%= path === '/' ? 'active' : '' %>">Home</a>
+      <a href="/shop" class="<%= path === '/shop' ? 'active' : '' %>">Shop</a>
+      <a href="/about" class="<%= path === '/about' ? 'active' : '' %>">About</a>
+
+      <% if (currentUser) { %>
+        <a href="/orders" class="<%= path === '/orders' ? 'active' : '' %>">My orders</a>
+        <% if (currentUser.role === 'admin') { %>
+          <a href="/admin/products" class="admin-link">Admin</a>
+        <% } %>
+        <span class="nav-user">Hi, <%= currentUser.name %></span>
+        <form action="/logout" method="POST" class="inline-form">
+          <button type="submit" class="link-button">Log out</button>
+        </form>
+      <% } else { %>
+        <a href="/login" class="<%= path === '/login' ? 'active' : '' %>">Log in</a>
+        <a href="/register" class="<%= path === '/register' ? 'active' : '' %>">Register</a>
+      <% } %>
+    </div>
+
+    <a class="cart-button" href="/cart">Cart <span id="cartCount"><%= cartCount %></span></a>
+  </nav>
+</header>

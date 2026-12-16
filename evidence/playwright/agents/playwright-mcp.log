@@ -1,0 +1,374 @@
+
+>>> browser_navigate {"url":"http://localhost:3100/shop"}
+### Ran Playwright code
+```js
+await page.goto('http://localhost:3100/shop');
+```
+### Page
+- Page URL: http://localhost:3100/shop
+- Page Title: Shop | Trailmark
+- Console: 1 errors, 1 warnings
+### Snapshot r1
+- [Snapshot](.playwright-mcp\page-2026-12-16T00-14-54-912Z.yml)
+### Events
+- New console entries: .playwright-mcp\console-2026-12-16T00-14-53-919Z.log#L1
+
+>>> browser_snapshot {}
+### Page
+- Page URL: http://localhost:3100/shop
+- Page Title: Shop | Trailmark
+- Console: 1 errors, 1 warnings
+### Snapshot r1
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Main navigation" [ref=e3]:
+      - link "TRAILMARK." [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Home" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e7] [cursor=pointer]:
+          - /url: ""
+        - link "About" [ref=e8] [cursor=pointer]:
+          - /url: /about
+        - link "Log in" [ref=e9] [cursor=pointer]:
+          - /url: /login
+        - link "Register" [ref=e10] [cursor=pointer]:
+          - /url: /register
+      - link "Cart 0" [ref=e11] [cursor=pointer]:
+        - /url: /cart
+        - text: Cart
+        - generic [ref=e12]: "0"
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - paragraph [ref=e18]: THE COLLECTION
+        - heading "Gear for your next trip" [level=1] [ref=e19]
+      - generic [ref=e20]:
+        - form "Product filters" [ref=e21]:
+          - generic [ref=e22]: Search
+          - searchbox "Search" [ref=e23]
+          - generic [ref=e24]: Category
+          - combobox "Category" [ref=e25]:
+            - option "All categories" [selected]
+            - option "Accessories"
+            - option "Camp"
+            - option "Footwear"
+            - option "Packs"
+          - generic [ref=e26]: Sort by
+          - combobox "Sort by" [ref=e27]:
+            - option "Featured" [selected]
+            - 'option "Price: low to high"'
+            - 'option "Price: high to low"'
+            - 'option "Name: A–Z"'
+          - button "Apply" [ref=e28] [cursor=pointer]
+          - button "Reset filters" [ref=e29] [cursor=pointer]
+        - generic [ref=e30]:
+          - paragraph [ref=e31]: Showing 6 of 12 products
+          - generic [ref=e32]:
+            - article [ref=e33]:
+              - generic [ref=e34]: Bestseller
+              - img "Summit Daypack 28L" [ref=e35]
+              - generic [ref=e36]:
+                - heading [level=3] [ref=e37]:
+                  - link "Summit Daypack 28L" [ref=e38] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea28
+                - paragraph [ref=e39]: A comfortable everyday pack with a padded laptop sleeve.
+                - generic [ref=e40]:
+                  - generic [ref=e41]: $79.00
+                  - button "Add to cart" [ref=e42] [cursor=pointer]
+            - article [ref=e43]:
+              - generic [ref=e44]: New
+              - img "Ridge Trail Boots" [ref=e45]
+              - generic [ref=e46]:
+                - heading [level=3] [ref=e47]:
+                  - link "Ridge Trail Boots" [ref=e48] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea29
+                - paragraph [ref=e49]: Grippy, supportive boots for rough paths and wet weather.
+                - generic [ref=e50]:
+                  - generic [ref=e51]: $124.00
+                  - button "Add to cart" [ref=e52] [cursor=pointer]
+            - article [ref=e53]:
+              - generic [ref=e54]: Popular
+              - img "Ember Camp Lantern" [ref=e55]
+              - generic [ref=e56]:
+                - heading [level=3] [ref=e57]:
+                  - link "Ember Camp Lantern" [ref=e58] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2a
+                - paragraph [ref=e59]: Warm, adjustable light for the tent, table, or backyard.
+                - generic [ref=e60]:
+                  - generic [ref=e61]: $36.00
+                  - button "Add to cart" [ref=e62] [cursor=pointer]
+            - article [ref=e63]:
+              - generic [ref=e64]: Everyday
+              - img "Trail Bottle 750ml" [ref=e65]
+              - generic [ref=e66]:
+                - heading [level=3] [ref=e67]:
+                  - link "Trail Bottle 750ml" [ref=e68] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2b
+                - paragraph [ref=e69]: A lightweight reusable bottle with a secure carry loop.
+                - generic [ref=e70]:
+                  - generic [ref=e71]: $22.00
+                  - button "Add to cart" [ref=e72] [cursor=pointer]
+            - article [ref=e73]:
+              - generic [ref=e74]: Limited
+              - img "Basecamp Two Tent" [ref=e75]
+              - generic [ref=e76]:
+                - heading [level=3] [ref=e77]:
+                  - link "Basecamp Two Tent" [ref=e78] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2c
+                - paragraph [ref=e79]: A simple two-person shelter for relaxed weekend trips.
+                - generic [ref=e80]:
+                  - generic [ref=e81]: $189.00
+                  - button "Add to cart" [ref=e82] [cursor=pointer]
+            - article [ref=e83]:
+              - generic [ref=e84]: Sold out
+              - img "Weekend Sleep Kit" [ref=e85]
+              - generic [ref=e86]:
+                - heading [level=3] [ref=e87]:
+                  - link "Weekend Sleep Kit" [ref=e88] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2d
+                - paragraph [ref=e89]: A compact sleeping bag and mat for mild-weather camping.
+                - generic [ref=e90]:
+                  - generic [ref=e91]: $98.00
+                  - button "Sold out" [disabled] [ref=e92] [cursor=pointer]
+          - navigation "Pages" [ref=e93]:
+            - button "← Previous" [disabled] [ref=e94]
+            - generic [ref=e95]: Page 1 of 2
+            - button "Next →" [ref=e96] [cursor=pointer]
+  - contentinfo [ref=e97]:
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - link "TRAILMARK." [ref=e100] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e101]: Good gear. Open air.
+        - paragraph [ref=e102]: You have visited Trailmark 1 time(s).
+      - generic [ref=e103]:
+        - heading "Explore" [level=3] [ref=e104]
+        - link "Shop" [ref=e105] [cursor=pointer]:
+          - /url: ""
+        - link "About us" [ref=e106] [cursor=pointer]:
+          - /url: /about
+        - link "Feedback" [ref=e107] [cursor=pointer]:
+          - /url: /feedback
+        - link "Products API (JSON)" [ref=e108] [cursor=pointer]:
+          - /url: /api/v1/products
+      - generic [ref=e109]:
+        - heading "Contact" [level=3] [ref=e110]
+        - link "hello@trailmark.example" [ref=e111] [cursor=pointer]:
+          - /url: mailto:hello@trailmark.example
+        - paragraph [ref=e112]: Mon–Fri, 9:00–17:00
+    - paragraph [ref=e113]: © 2026 Trailmark. Web Technologies lab final project (Node.js, Express, MongoDB, EJS).
+```
+### Events
+- New console entries: .playwright-mcp\console-2026-12-16T00-14-53-919Z.log#L2
+
+>>> browser_console_messages {}
+### Result
+Total messages: 2 (Errors: 1, Warnings: 1)
+
+[WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:64
+[ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3100/favicon.ico:1
+
+>>> browser_click {"target":"e42","element":"first Add to cart button"}
+### Ran Playwright code
+```js
+await page.getByRole('article').filter({ hasText: 'BestsellerSummit Daypack 28LA' }).getByRole('button').click();
+```
+### Page
+- Page URL: http://localhost:3100/shop
+- Page Title: Shop | Trailmark
+- Console: 1 errors, 1 warnings
+### Snapshot r2
+- [Snapshot](.playwright-mcp\page-2026-12-16T00-14-59-367Z.yml)
+### Snapshot changes since r1
+```diff
+- - generic [active] [ref=e1]:
++ - generic [ref=e1]:
+    - banner [ref=e2]:
+      - navigation "Main navigation" [ref=e3]:
+-       - link "Cart 0" [ref=e11] [cursor=pointer]:
+-         - /url: /cart
+-         - text: Cart
+-         - generic [ref=e12]: "0"
++       - link "Cart 1" [ref=e114] [cursor=pointer]:
++         - /url: /cart
++         - text: Cart
++         - generic [ref=e12]: "1"
+    - main [ref=e13]:
+      - generic [ref=e15]:
+        - generic [ref=e20]:
+          - generic [ref=e30]:
+            - generic [ref=e32]:
+              - article [ref=e33]:
+                - generic [ref=e36]:
+                  - generic [ref=e40]:
+-                   - button "Add to cart" [ref=e42] [cursor=pointer]
++                   - button "Add to cart" [active] [ref=e42] [cursor=pointer]
+    ...
++   - status [ref=e115]: Summit Daypack 28L added to cart
+```
+
+>>> browser_snapshot {}
+### Page
+- Page URL: http://localhost:3100/shop
+- Page Title: Shop | Trailmark
+- Console: 1 errors, 1 warnings
+### Snapshot r2
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Main navigation" [ref=e3]:
+      - link "TRAILMARK." [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Home" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e7] [cursor=pointer]:
+          - /url: ""
+        - link "About" [ref=e8] [cursor=pointer]:
+          - /url: /about
+        - link "Log in" [ref=e9] [cursor=pointer]:
+          - /url: /login
+        - link "Register" [ref=e10] [cursor=pointer]:
+          - /url: /register
+      - link "Cart 1" [ref=e114] [cursor=pointer]:
+        - /url: /cart
+        - text: Cart
+        - generic [ref=e12]: "1"
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - paragraph [ref=e18]: THE COLLECTION
+        - heading "Gear for your next trip" [level=1] [ref=e19]
+      - generic [ref=e20]:
+        - form "Product filters" [ref=e21]:
+          - generic [ref=e22]: Search
+          - searchbox "Search" [ref=e23]
+          - generic [ref=e24]: Category
+          - combobox "Category" [ref=e25]:
+            - option "All categories" [selected]
+            - option "Accessories"
+            - option "Camp"
+            - option "Footwear"
+            - option "Packs"
+          - generic [ref=e26]: Sort by
+          - combobox "Sort by" [ref=e27]:
+            - option "Featured" [selected]
+            - 'option "Price: low to high"'
+            - 'option "Price: high to low"'
+            - 'option "Name: A–Z"'
+          - button "Apply" [ref=e28] [cursor=pointer]
+          - button "Reset filters" [ref=e29] [cursor=pointer]
+        - generic [ref=e30]:
+          - paragraph [ref=e31]: Showing 6 of 12 products
+          - generic [ref=e32]:
+            - article [ref=e33]:
+              - generic [ref=e34]: Bestseller
+              - img "Summit Daypack 28L" [ref=e35]
+              - generic [ref=e36]:
+                - heading [level=3] [ref=e37]:
+                  - link "Summit Daypack 28L" [ref=e38] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea28
+                - paragraph [ref=e39]: A comfortable everyday pack with a padded laptop sleeve.
+                - generic [ref=e40]:
+                  - generic [ref=e41]: $79.00
+                  - button "Add to cart" [active] [ref=e42] [cursor=pointer]
+            - article [ref=e43]:
+              - generic [ref=e44]: New
+              - img "Ridge Trail Boots" [ref=e45]
+              - generic [ref=e46]:
+                - heading [level=3] [ref=e47]:
+                  - link "Ridge Trail Boots" [ref=e48] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea29
+                - paragraph [ref=e49]: Grippy, supportive boots for rough paths and wet weather.
+                - generic [ref=e50]:
+                  - generic [ref=e51]: $124.00
+                  - button "Add to cart" [ref=e52] [cursor=pointer]
+            - article [ref=e53]:
+              - generic [ref=e54]: Popular
+              - img "Ember Camp Lantern" [ref=e55]
+              - generic [ref=e56]:
+                - heading [level=3] [ref=e57]:
+                  - link "Ember Camp Lantern" [ref=e58] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2a
+                - paragraph [ref=e59]: Warm, adjustable light for the tent, table, or backyard.
+                - generic [ref=e60]:
+                  - generic [ref=e61]: $36.00
+                  - button "Add to cart" [ref=e62] [cursor=pointer]
+            - article [ref=e63]:
+              - generic [ref=e64]: Everyday
+              - img "Trail Bottle 750ml" [ref=e65]
+              - generic [ref=e66]:
+                - heading [level=3] [ref=e67]:
+                  - link "Trail Bottle 750ml" [ref=e68] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2b
+                - paragraph [ref=e69]: A lightweight reusable bottle with a secure carry loop.
+                - generic [ref=e70]:
+                  - generic [ref=e71]: $22.00
+                  - button "Add to cart" [ref=e72] [cursor=pointer]
+            - article [ref=e73]:
+              - generic [ref=e74]: Limited
+              - img "Basecamp Two Tent" [ref=e75]
+              - generic [ref=e76]:
+                - heading [level=3] [ref=e77]:
+                  - link "Basecamp Two Tent" [ref=e78] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2c
+                - paragraph [ref=e79]: A simple two-person shelter for relaxed weekend trips.
+                - generic [ref=e80]:
+                  - generic [ref=e81]: $189.00
+                  - button "Add to cart" [ref=e82] [cursor=pointer]
+            - article [ref=e83]:
+              - generic [ref=e84]: Sold out
+              - img "Weekend Sleep Kit" [ref=e85]
+              - generic [ref=e86]:
+                - heading [level=3] [ref=e87]:
+                  - link "Weekend Sleep Kit" [ref=e88] [cursor=pointer]:
+                    - /url: /products/6b21d7e72bdb0420a9f0ea2d
+                - paragraph [ref=e89]: A compact sleeping bag and mat for mild-weather camping.
+                - generic [ref=e90]:
+                  - generic [ref=e91]: $98.00
+                  - button "Sold out" [disabled] [ref=e92] [cursor=pointer]
+          - navigation "Pages" [ref=e93]:
+            - button "← Previous" [disabled] [ref=e94]
+            - generic [ref=e95]: Page 1 of 2
+            - button "Next →" [ref=e96] [cursor=pointer]
+  - contentinfo [ref=e97]:
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - link "TRAILMARK." [ref=e100] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e101]: Good gear. Open air.
+        - paragraph [ref=e102]: You have visited Trailmark 1 time(s).
+      - generic [ref=e103]:
+        - heading "Explore" [level=3] [ref=e104]
+        - link "Shop" [ref=e105] [cursor=pointer]:
+          - /url: ""
+        - link "About us" [ref=e106] [cursor=pointer]:
+          - /url: /about
+        - link "Feedback" [ref=e107] [cursor=pointer]:
+          - /url: /feedback
+        - link "Products API (JSON)" [ref=e108] [cursor=pointer]:
+          - /url: /api/v1/products
+      - generic [ref=e109]:
+        - heading "Contact" [level=3] [ref=e110]
+        - link "hello@trailmark.example" [ref=e111] [cursor=pointer]:
+          - /url: mailto:hello@trailmark.example
+        - paragraph [ref=e112]: Mon–Fri, 9:00–17:00
+    - paragraph [ref=e113]: © 2026 Trailmark. Web Technologies lab final project (Node.js, Express, MongoDB, EJS).
+  - status [ref=e115]: Summit Daypack 28L added to cart
+```
+
+>>> browser_take_screenshot {"filename":"mcp-shop.png"}
+### Result
+- [Screenshot of viewport](./mcp-shop.png)
+### Ran Playwright code
+```js
+// Screenshot viewport and save it as ./mcp-shop.png
+await page.screenshot({
+  path: './mcp-shop.png',
+  scale: 'css',
+  type: 'png'
+});
+```

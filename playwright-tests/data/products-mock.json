@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": [
+    { "_id": "000000000000000000000001", "name": "Mocked Summit Rope", "category": "Camp", "description": "Stubbed by cy.intercept().", "price": 40, "stock": 2, "badge": "Mock", "image": "/images/gear.jpg" },
+    { "_id": "000000000000000000000002", "name": "Mocked Trail Map", "category": "Accessories", "description": "Stubbed by cy.intercept().", "price": 9.5, "stock": 0, "badge": "", "image": "/images/bottle.jpg" }
+  ],
+  "meta": { "total": 2, "page": 1, "limit": 6, "totalPages": 1 }
+}

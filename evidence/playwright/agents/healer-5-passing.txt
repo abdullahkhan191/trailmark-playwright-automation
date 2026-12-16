@@ -1,0 +1,9 @@
+
+Running 6 tests using 1 worker
+  ok 1 [id=f376efe52c54b1a876fd-d24f62fc6a27616b6184] [project=setup] › tests\auth.setup.js:6:3 › AUTH-SETUP save the customer session (1.9s)
+  ok 2 [id=f376efe52c54b1a876fd-2b5fed20815e25cad0b8] [project=setup] › tests\auth.setup.js:6:3 › AUTH-SETUP save the admin session (1.6s)
+  ok 3 [id=93bb8b521dec82609551-df3da90078c72c33e153] [project=chromium] › tests\generated\empty-cart.spec.js:7:3 › Empty cart › GEN-03 empty cart leads back to the shop (2.0s)
+  ok 4 [id=ef324d384024b75165bd-b48976abf774927cc977] [project=chromium] › tests\generated\feedback-success.spec.js:7:3 › Feedback form › GEN-02 valid feedback shows a thank you message (1.7s)
+  ok 5 [id=a073ed256a27fe34845e-0da5f86d5d19413ccd0c] [project=chromium] › tests\generated\feedback-validation.spec.js:7:3 › Feedback form › GEN-01 empty feedback is rejected with three messages (1.7s)
+  ok 6 [id=b10a63cbdfb017f84d47-f1524abf66e02fad837f] [project=chromium] › tests\generated\seed.spec.js:5:3 › Seed › seed (2.1s)
+  6 passed (13.8s)

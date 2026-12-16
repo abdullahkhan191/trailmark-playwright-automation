@@ -1,0 +1,74 @@
+<!-- views/home.ejs: home page. "featured" comes from the database (pageController.home). -->
+<section class="hero" id="home">
+  <div class="hero-content container-wide">
+    <p class="hero-label">OUTDOOR ESSENTIALS</p>
+    <h1>Make room for<br>the outside.</h1>
+    <p>Simple, dependable gear for weekends under open skies.</p>
+    <a class="primary-button" href="/shop">Shop the collection</a>
+  </div>
+</section>
+
+<section class="section container-wide">
+  <div class="section-heading">
+    <p class="mono">FEATURED GEAR</p>
+    <h2>Picked for your next trip</h2>
+  </div>
+
+  <!-- EJS loop (Lecture 14): one card for each product, built on the SERVER -->
+  <% if (featured.length === 0) { %>
+    <p class="empty-state">No products yet. Run "npm run seed" to add some.</p>
+  <% } else { %>
+    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+      <% featured.forEach(function (product) { %>
+        <article class="product-card">
+          <% if (product.badge) { %><span class="badge"><%= product.badge %></span><% } %>
+          <img src="<%= product.image %>" alt="<%= product.name %>">
+          <div class="product-info">
+            <h3><a href="/products/<%= product._id %>"><%= product.name %></a></h3>
+            <p><%= product.description %></p>
+            <div class="product-meta">
+              <span class="price">$<%= product.price.toFixed(2) %></span>
+              <button class="add-button" data-add-to-cart="<%= product._id %>">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  <% } %>
+</section>
+
+<!-- Trail weather: jQuery + AJAX request to a free public API (Lab 9) -->
+<section class="section container-wide pt-0">
+  <div class="weather-box">
+    <div>
+      <p class="mono">PLAN YOUR TRIP</p>
+      <h2>Trail weather</h2>
+      <p>Pick a destination to see the current weather. Data is loaded live from the free Open-Meteo API.</p>
+      <label for="weatherCity" class="form-label fw-semibold">Destination</label>
+      <select id="weatherCity" class="form-select">
+        <option value="">Choose a place...</option>
+        <option value="33.6844,73.0479">Islamabad</option>
+        <option value="33.9070,73.3943">Murree</option>
+        <option value="35.2971,75.6333">Skardu</option>
+        <option value="35.9208,74.3080">Gilgit</option>
+        <option value="34.7717,72.3600">Swat</option>
+      </select>
+    </div>
+    <div id="weatherResult" class="weather-result" aria-live="polite">
+      <p class="muted">No destination selected yet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section container-wide pt-0">
+  <article class="info-banner">
+    <div>
+      <p class="mono">WEEKEND NOTE</p>
+      <h2>Free delivery on orders over $100.</h2>
+      <p>Pack light, leave no trace, and take the long way home.</p>
+    </div>
+    <a href="/shop">Find your gear <span aria-hidden="true">→</span></a>
+  </article>
+</section>
+
+<script src="/js/weather.js"></script>

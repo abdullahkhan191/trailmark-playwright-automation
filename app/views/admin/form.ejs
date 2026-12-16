@@ -1,0 +1,62 @@
+<!-- views/admin/form.ejs: one form used for BOTH "Add product" and "Edit product".
+     "action" tells the form where to send the data. -->
+<section class="auth-section">
+  <div class="auth-card wide">
+    <p class="mono">ADMIN</p>
+    <h1 class="page-title"><%= title %></h1>
+
+    <% if (errors.length > 0) { %>
+      <div class="alert alert-danger">
+        <% errors.forEach(function (err) { %><div><%= err %></div><% }) %>
+      </div>
+    <% } %>
+    <p id="formErrors" class="field-error"></p>
+
+    <form id="productForm" action="<%= action %>" method="POST" novalidate>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" value="<%= product.name || '' %>">
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6 form-row">
+          <label for="category">Category</label>
+          <select id="category" name="category" class="form-select">
+            <% categories.forEach(function (cat) { %>
+              <option value="<%= cat %>" <%= product.category === cat ? 'selected' : '' %>><%= cat %></option>
+            <% }) %>
+          </select>
+        </div>
+        <div class="col-md-6 form-row">
+          <label for="badge">Badge (optional)</label>
+          <input type="text" id="badge" name="badge" value="<%= product.badge || '' %>" placeholder="New, Popular...">
+        </div>
+        <div class="col-md-6 form-row">
+          <label for="price">Price ($)</label>
+          <input type="number" id="price" name="price" step="0.01" value="<%= product.price ?? '' %>">
+        </div>
+        <div class="col-md-6 form-row">
+          <label for="stock">Stock</label>
+          <input type="number" id="stock" name="stock" value="<%= product.stock ?? 0 %>">
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="image">Image</label>
+        <select id="image" name="image" class="form-select">
+          <% ['backpack', 'boots', 'bottle', 'camp', 'gear', 'lantern'].forEach(function (img) { %>
+            <option value="/images/<%= img %>.jpg" <%= product.image === '/images/' + img + '.jpg' ? 'selected' : '' %>><%= img %>.jpg</option>
+          <% }) %>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="3" class="form-control"><%= product.description || '' %></textarea>
+      </div>
+      <div class="form-actions">
+        <a class="secondary-button" href="/admin/products">Cancel</a>
+        <button type="submit" class="primary-button">Save product</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script src="/js/admin.js"></script>

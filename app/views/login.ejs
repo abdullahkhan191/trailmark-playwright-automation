@@ -1,0 +1,26 @@
+<!-- views/login.ejs -->
+<section class="auth-section">
+  <div class="auth-card">
+    <p class="mono">WELCOME BACK</p>
+    <h1 class="page-title">Log in</h1>
+
+    <form action="/login" method="POST">
+      <div class="form-row">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" value="<%= email %>" required placeholder="you@example.com">
+      </div>
+      <div class="form-row">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required placeholder="Your password">
+      </div>
+      <button type="submit" class="primary-button w-100">Log in</button>
+      <p class="auth-switch">New here? <a href="/register">Create an account</a></p>
+    </form>
+
+    <div class="demo-accounts">
+      <strong>Test accounts (created by npm run seed)</strong>
+      <span>Admin: admin@trailmark.test / Admin@123</span>
+      <span>Customer: customer@trailmark.test / Customer@123</span>
+    </div>
+  </div>
+</section>

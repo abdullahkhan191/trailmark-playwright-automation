@@ -1,0 +1,44 @@
+
+Running 3 tests using 1 worker
+  ok 1 [id=f376efe52c54b1a876fd-d24f62fc6a27616b6184] [project=setup] › tests\auth.setup.js:6:3 › AUTH-SETUP save the customer session (2.0s)
+  ok 2 [id=f376efe52c54b1a876fd-2b5fed20815e25cad0b8] [project=setup] › tests\auth.setup.js:6:3 › AUTH-SETUP save the admin session (1.6s)
+  x  3 [id=93bb8b521dec82609551-df3da90078c72c33e153] [project=chromium] › tests\generated\empty-cart.spec.js:7:3 › Empty cart › GEN-03 empty cart leads back to the shop (31.3s)
+  1) [id=93bb8b521dec82609551-df3da90078c72c33e153] [project=chromium] › tests\generated\empty-cart.spec.js:7:3 › Empty cart › GEN-03 empty cart leads back to the shop 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('link', { name: 'Continue shopping' })
+
+
+      11 |     await expect(page.getByText('Your cart is empty.')).toBeVisible();
+      12 |     // 2. Go to the shop
+    > 13 |     await page.getByRole('link', { name: 'Continue shopping' }).click();
+         |                                                                 ^
+      14 |     // Expect the shop address
+      15 |     await expect(page).toHaveURL(/\/shop$/);
+      16 |   });
+        at C:\Users\Abdullah Khan\Desktop\Studies\AST\Lab\Lab Final\trailmark-automation\playwright-tests\tests\generated\empty-cart.spec.js:13:65
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\generated-empty-cart-Empty-72025-cart-leads-back-to-the-shop-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\generated-empty-cart-Empty-72025-cart-leads-back-to-the-shop-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\generated-empty-cart-Empty-72025-cart-leads-back-to-the-shop-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\generated-empty-cart-Empty-72025-cart-leads-back-to-the-shop-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\generated-empty-cart-Empty-72025-cart-leads-back-to-the-shop-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [id=93bb8b521dec82609551-df3da90078c72c33e153] [project=chromium] › tests\generated\empty-cart.spec.js:7:3 › Empty cart › GEN-03 empty cart leads back to the shop 
+  2 passed (37.7s)

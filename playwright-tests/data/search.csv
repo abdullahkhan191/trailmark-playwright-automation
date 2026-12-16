@@ -1,0 +1,7 @@
+id,term,total,expected,kind
+DDT-SRCH-01,tent,1,Basecamp Two Tent,positive
+DDT-SRCH-02,trail,4,Ridge Trail Boots,positive
+DDT-SRCH-03,PACK,2,Summit Daypack 28L,positive (upper case)
+DDT-SRCH-04,flask,1,Insulated Steel Flask,positive
+DDT-SRCH-05,submarine,0,,negative (unknown item)
+DDT-SRCH-06,c++,0,,negative (special characters)

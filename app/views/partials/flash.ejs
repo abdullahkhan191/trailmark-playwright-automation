@@ -1,0 +1,11 @@
+<!-- views/partials/flash.ejs: one-time messages from req.flash() (Lecture 14). -->
+<% if (successMessages.length || errorMessages.length) { %>
+  <div class="container-wide flash-area">
+    <% successMessages.forEach(function (msg) { %>
+      <div class="alert alert-success" role="alert"><%= msg %></div>
+    <% }) %>
+    <% errorMessages.forEach(function (msg) { %>
+      <div class="alert alert-danger" role="alert"><%= msg %></div>
+    <% }) %>
+  </div>
+<% } %>

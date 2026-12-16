@@ -1,0 +1,44 @@
+<!-- views/orders.ejs: the user's orders. item.product is a full Product document
+     because orderController used .populate('items.product'). -->
+<section class="section container-wide">
+  <p class="mono">ORDER HISTORY</p>
+  <h1 class="page-title">My orders</h1>
+
+  <% if (orders.length === 0) { %>
+    <div class="empty-state">
+      <p>You have not placed any orders yet.</p>
+      <a class="primary-button" href="/shop">Start shopping</a>
+    </div>
+  <% } %>
+
+  <% orders.forEach(function (order) { %>
+    <article class="order-card">
+      <header class="order-head">
+        <div>
+          <strong>Order #<%= order._id.toString().slice(-6).toUpperCase() %></strong>
+          <span class="muted"> · <%= order.createdAt.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }) %></span>
+        </div>
+        <span class="status-pill"><%= order.status %></span>
+      </header>
+      <table class="table table-sm mb-2">
+        <thead><tr><th>Product</th><th>Category</th><th>Qty</th><th>Price</th></tr></thead>
+        <tbody>
+          <% order.items.forEach(function (item) { %>
+            <tr>
+              <td><%= item.product ? item.product.name : 'Product no longer available' %></td>
+              <td><%= item.product ? item.product.category : '-' %></td>
+              <td><%= item.quantity %></td>
+              <td>$<%= (item.price * item.quantity).toFixed(2) %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+      <% if (order.status === 'Placed') { %>
+        <form action="/orders/<%= order._id %>/cancel" method="POST" class="inline-form">
+          <button type="submit" class="link-button cancel-order">Cancel order</button>
+        </form>
+      <% } %>
+      <p class="order-total">Total: <strong>$<%= order.total.toFixed(2) %></strong></p>
+    </article>
+  <% }) %>
+</section>

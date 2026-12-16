@@ -1,0 +1,15 @@
+<!-- views/partials/footer.ejs -->
+<footer class="site-footer">
+  <div class="container-wide footer-grid">
+    <div>
+      <a class="brand" href="/">TRAILMARK<span>.</span></a>
+      <p>Good gear. Open air.</p>
+      <% if (typeof visits !== 'undefined') { %>
+        <p class="visits">You have visited Trailmark <%= visits %> time(s).</p>
+      <% } %>
+    </div>
+    <div><h3>Explore</h3><a href="/shop">Shop</a><a href="/about">About us</a><a href="/feedback">Feedback</a><a href="/api/v1/products">Products API (JSON)</a></div>
+    <div><h3>Contact</h3><a href="mailto:hello@trailmark.example">hello@trailmark.example</a><p>Mon–Fri, 9:00–17:00</p></div>
+  </div>
+  <p class="copyright">© 2026 Trailmark. Web Technologies lab final project (Node.js, Express, MongoDB, EJS).</p>
+</footer>

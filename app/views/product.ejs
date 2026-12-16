@@ -1,0 +1,22 @@
+<!-- views/product.ejs: one product, rendered on the server (SSR). -->
+<section class="section container-wide">
+  <a href="/shop" class="back-link">← Back to shop</a>
+  <div class="product-detail">
+    <img src="<%= product.image %>" alt="<%= product.name %>">
+    <div>
+      <p class="mono"><%= product.category.toUpperCase() %></p>
+      <h1 class="page-title"><%= product.name %></h1>
+      <p class="detail-price">$<%= product.price.toFixed(2) %></p>
+      <p><%= product.description %></p>
+
+      <!-- EJS conditional: a different message depending on the stock -->
+      <% if (product.stock === 0) { %>
+        <p class="stock out">Out of stock</p>
+        <button class="primary-button" disabled>Sold out</button>
+      <% } else { %>
+        <p class="stock">In stock: <%= product.stock %> left</p>
+        <button class="primary-button" data-add-to-cart="<%= product._id %>">Add to cart</button>
+      <% } %>
+    </div>
+  </div>
+</section>

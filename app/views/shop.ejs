@@ -1,0 +1,53 @@
+<!-- views/shop.ejs: only the page "shell".
+     The product cards are created in the BROWSER by public/js/shop.js,
+     which loads them from GET /api/v1/products with fetch() (Client-Side Rendering). -->
+<section class="shop-section">
+  <div class="container-wide">
+    <div class="shop-heading">
+      <div>
+        <p class="mono">THE COLLECTION</p>
+        <h1 class="page-title">Gear for your next trip</h1>
+      </div>
+      <button class="secondary-button filter-toggle" id="filterButton" aria-expanded="false" aria-controls="filters">Filters</button>
+    </div>
+
+    <div class="shop-layout">
+      <!-- A normal GET form: its values become the query string (?search=...&category=...) -->
+      <form class="filters" id="filters" action="/shop" method="GET" aria-label="Product filters">
+        <label for="searchInput">Search</label>
+        <input type="search" id="searchInput" name="search" placeholder="Search products...">
+
+        <label for="categorySelect">Category</label>
+        <select id="categorySelect" name="category">
+          <option value="all">All categories</option>
+          <!-- more options are added by shop.js from /api/v1/products/categories -->
+        </select>
+
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect" name="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name: A–Z</option>
+        </select>
+
+        <button type="submit" class="primary-button mt-2">Apply</button>
+        <button type="button" class="text-button" id="resetFilters">Reset filters</button>
+      </form>
+
+      <div>
+        <p class="results-line" id="resultsLine" aria-live="polite">Loading products...</p>
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        <p id="emptyState" class="empty-state" hidden>No products match your search.</p>
+
+        <nav class="pager" id="pager" aria-label="Pages" hidden>
+          <button type="button" class="secondary-button" id="prevPage">← Previous</button>
+          <span id="pageInfo"></span>
+          <button type="button" class="secondary-button" id="nextPage">Next →</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="/js/shop.js"></script>

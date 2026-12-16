@@ -1,0 +1,21 @@
+{
+  "name": "trailmark-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation framework for the Trailmark store (AST lab final project)",
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.87",
+    "@playwright/test": "^1.66.0",
+    "csv-parse": "^7.0.3"
+  },
+  "scripts": {
+    "test": "playwright test --project=chromium --project=firefox --project=webkit --project=mobile-chrome --project=mobile-safari --project=api --project=visual",
+    "test:chromium": "playwright test --project=chromium",
+    "test:smoke": "playwright test --grep @smoke --project=chromium --project=api",
+    "test:api": "playwright test --project=api",
+    "test:defects": "playwright test --project=defects",
+    "visual:update": "playwright test --project=visual --update-snapshots",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen http://localhost:3100"
+  }
+}

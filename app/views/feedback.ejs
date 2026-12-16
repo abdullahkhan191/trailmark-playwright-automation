@@ -1,0 +1,30 @@
+<!-- views/feedback.ejs: feedback form, checked on the server. -->
+<section class="auth-section">
+  <div class="auth-card">
+    <p class="mono">TELL US</p>
+    <h1 class="page-title">Feedback</h1>
+    <form id="feedbackForm" action="/feedback" method="POST" novalidate>
+      <div class="form-row">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" value="<%= form.email || '' %>" placeholder="you@example.com">
+        <small class="field-error" data-error-for="email"><%= errors.email || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="rating">Rating</label>
+        <select id="rating" name="rating" class="form-select">
+          <option value="">Choose...</option>
+          <% [5, 4, 3, 2, 1].forEach(function (n) { %>
+            <option value="<%= n %>" <%= String(form.rating) === String(n) ? 'selected' : '' %>><%= n %></option>
+          <% }) %>
+        </select>
+        <small class="field-error" data-error-for="rating"><%= errors.rating || '' %></small>
+      </div>
+      <div class="form-row">
+        <label for="message">Your feedback</label>
+        <textarea id="message" name="message" rows="4" class="form-control"><%= form.message || '' %></textarea>
+        <small class="field-error" data-error-for="message"><%= errors.message || '' %></small>
+      </div>
+      <button type="submit" class="primary-button w-100">Send feedback</button>
+    </form>
+  </div>
+</section>

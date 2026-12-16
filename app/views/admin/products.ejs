@@ -1,0 +1,39 @@
+<!-- views/admin/products.ejs: product table for the admin.
+     Searching the table and deleting rows is done with jQuery (public/js/admin.js). -->
+<section class="section container-wide">
+  <div class="admin-head">
+    <div>
+      <p class="mono">ADMIN</p>
+      <h1 class="page-title">Manage products</h1>
+    </div>
+    <a class="primary-button" href="/admin/products/new">+ Add product</a>
+  </div>
+
+  <input type="search" id="adminSearch" class="form-control admin-search" placeholder="Filter this table by name or category...">
+  <p id="adminMessage" class="admin-message" aria-live="polite"></p>
+
+  <div class="table-responsive">
+    <table class="table table-hover align-middle admin-table">
+      <thead>
+        <tr><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Actions</th></tr>
+      </thead>
+      <tbody>
+        <% products.forEach(function (product) { %>
+          <tr data-id="<%= product._id %>">
+            <td class="product-name"><%= product.name %></td>
+            <td class="product-category"><%= product.category %></td>
+            <td>$<%= product.price.toFixed(2) %></td>
+            <td class="<%= product.stock === 0 ? 'text-danger fw-semibold' : '' %>"><%= product.stock %></td>
+            <td class="actions">
+              <a class="btn btn-sm btn-outline-dark" href="/admin/products/<%= product._id %>/edit">Edit</a>
+              <button class="btn btn-sm btn-outline-danger delete-button" data-name="<%= product.name %>">Delete</button>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Total products: <span id="productTotal"><%= products.length %></span></p>
+</section>
+
+<script src="/js/admin.js"></script>

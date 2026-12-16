@@ -1,0 +1,8 @@
+[
+  { "id": "DDT-LOGIN-01", "case": "valid customer", "role": "customer", "expect": "Welcome back, Test Customer!" },
+  { "id": "DDT-LOGIN-02", "case": "valid admin", "role": "admin", "expect": "Welcome back, Trailmark Admin!" },
+  { "id": "DDT-LOGIN-03", "case": "wrong password", "email": "customer@trailmark.test", "password": "Wrong@123", "expect": "Invalid email or password." },
+  { "id": "DDT-LOGIN-04", "case": "unknown email", "email": "nobody@trailmark.test", "password": "Wrong@123", "expect": "Invalid email or password." },
+  { "id": "DDT-LOGIN-05", "case": "empty password", "email": "customer@trailmark.test", "password": "", "invalid": "password" },
+  { "id": "DDT-LOGIN-06", "case": "empty email", "email": "", "password": "Wrong@123", "invalid": "email" }
+]
